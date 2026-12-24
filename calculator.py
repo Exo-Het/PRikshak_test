@@ -25,3 +25,7 @@ class Calculator:
     # Calculate the average of a list of numbers.
     def average(self, numbers: list[float]) -> float:
         return sum(numbers) / len(numbers)
+
+    # Evaluate a math expression from user input.
+    def evaluate(self, expression: str) -> float:
+        return eval(expression)
